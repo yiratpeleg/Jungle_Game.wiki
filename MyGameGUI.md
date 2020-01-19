@@ -23,5 +23,11 @@ defult constructor - in this constructor the user chose the level of the game an
 #### Methods in MyGameGUI:
 * FruitsGui - this method responsible for drawing the fruits in the game.
 * robotsGui - this method responsible for drawing the robots in the game.
-* AddRobot - 
+* AddRobot - with this method the player able to places the robots on the graph.
+* moveRobotByClick - with this method the player able to move the robots on the graph.
+* getTheRobot - An auxiliary function that found the node on which the robot is clicked.
+* getNextNode - An auxiliary function that found the node on which the robot is clicked.
+* run - this method run the game.
+* myGrade - this function takes from the server as points earned in the game. 
+* getG - this method return the gui that draw the graph.
 
