@@ -1,0 +1,1 @@
+This method make a KML-file that in the end of the game the user can see his game on Google Earth application.  
