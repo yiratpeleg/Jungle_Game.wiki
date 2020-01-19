@@ -3,7 +3,7 @@ This class build single edge.
  An object from class Edge contain the follow feature:
 * Src - the key of tne node that represent the source.
 * Dest - the key of tne node that represent the destination.
-* Tag - it like flag that change if we pass in this edge during the path.
+* Tag - its flag that change when pass on edge.
 * Weight - how much cost to pass on this edge in the path.
 * Info.
 
