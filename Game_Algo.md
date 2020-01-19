@@ -1,5 +1,7 @@
 In this class we solved a algorithmic problems as - What is the best fruit eating strategy.
 
+This class represent the Automatic game.
+
 An object from class Graph_Algo contain the follow feature:
 * GraphGame - is the graph taht represent the route of the game.
 * fruits - represent the list of the fruits in the current game.
