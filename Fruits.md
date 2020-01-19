@@ -8,6 +8,10 @@ An object from class Fruits contain the follow feature:
 In order to build Fruits there is constructor:
 * Defult constructor - the user just need to declare about the fruit without else parameters.
 
+#### Method:
+
+* init: This method get a jason file that represent fruit and make him to fruit object.
+
 There is get method and set methot for each feature.
 There is toString method to print the node.
 
