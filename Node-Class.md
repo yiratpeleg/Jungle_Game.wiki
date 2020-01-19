@@ -1,7 +1,7 @@
 This class build single node.
 An object from class Node contain the follow feature:
 * Key - it the ID of this node in the graph.
-* Tag - it like flag that change if we pass in this node during the path.
+* Tag - its flag that change when pass on node.
 * Weight - it represent the cost of the path that take to get from Src to this node that represent the Dest.
 * Location - represent the locatiobn of the node on the axis - X, Y, Z.
 * Info
