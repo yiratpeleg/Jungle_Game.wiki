@@ -4,7 +4,7 @@ An object from class Robots contain the follow feature:
 * Value - represents the points earned by the robot.
 * Id - represent the ID of the robot
 * Pic - represent the picture of the robot (in our case Moneky).
-* Dest - represent the destination node that the robot go to. The destination is represented by the key of the node.
+* Dest - represent the destination node that the robot go to.
 * Speed - represent the speed of the robot.
 
 In order to build robot there is constructor:
@@ -26,3 +26,5 @@ Robot:
 * location = (0,0,0) (it's mean that x=0 & y=0 & z=0).
 * speed = 8
 * dest = 5
+
+Note: The destination of the robot represented by the key of the node.
