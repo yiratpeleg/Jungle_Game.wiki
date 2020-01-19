@@ -1,1 +1,1 @@
-This class draw the the grap.
+This class responsible for drawing all game data to user with help class STDraw.
