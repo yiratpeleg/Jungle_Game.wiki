@@ -6,6 +6,7 @@ An object from class Robots contain the follow feature:
 * Pic - represent the picture of the robot (in our case Moneky).
 * Dest - represent the destination node that the robot go to.
 * Speed - represent the speed of the robot.
+* destFruit - represent the deatination of the robot
 
 In order to build robot there is constructor:
 * Defult constructor - the user just need to declare about the fruit without else parameters.
