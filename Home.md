@@ -8,4 +8,4 @@ The game based on Grahs with nodes and edges taht represent the route.
 
 The goal of the game is to eat as much fruit as possible and earn as many points as possible.
 
-# GOOD LUCK!
+# HAVE FUN!
