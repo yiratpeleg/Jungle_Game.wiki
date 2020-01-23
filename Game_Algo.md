@@ -17,3 +17,4 @@ Constructor that get the game service - the user need to give game service.
 * getListOfEdgeF - this method return list of edge that the fruits of the game lies on.
 * locationRobot - this method places the robots in the most strategic place before the start of the game.
 * nextNode - this method get specific robot and the DGraph of the game and considers the next robot's move to the nearest fruit. The function is aided in the shortestPathDist algorithm.
+* runToFruitRobot - this is an auxiliary function אם move the robot from the method "next node" to the closest fruit.  
