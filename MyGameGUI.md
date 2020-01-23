@@ -30,5 +30,6 @@ defult constructor - in this constructor the user chose the level of the game an
 * run - this method run the game.
 * myGrade - this function takes from the server as points earned in the game. 
 * getG - this method return the gui that draw the graph.
-* moveRobotsAutomatic - This function updating new robot location during the game.
+* moveRobotsAutomatic - This function updating new robot location during the automatic game.
+* moveRobotsToDest - This function move the robot to him dest during the menual game.
 
