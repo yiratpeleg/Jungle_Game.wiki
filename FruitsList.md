@@ -2,7 +2,6 @@ An object from the FruitsList class is a collection of Fruits. In order to reali
 
 An object from class FruitsList contain the follow feature:
 * frutis - represent the list of the fruits.
-* AmountFruits - represents the amount of fruit.
 * numGame - represent the specific game service.
 
 In order to build FruitsList there is constructor:
